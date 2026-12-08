@@ -1,0 +1,36 @@
+{
+  "name": "office-suite-lite",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@tiptap/core": "3.35.2",
+    "@tiptap/extension-highlight": "3.35.2",
+    "@tiptap/extension-image": "3.35.2",
+    "@tiptap/extension-table": "3.35.2",
+    "@tiptap/extension-text-align": "3.35.2",
+    "@tiptap/extension-text-style": "3.35.2",
+    "@tiptap/pm": "3.35.2",
+    "@tiptap/starter-kit": "3.35.2",
+    "docx": "9.16.2",
+    "dompurify": "3.5.1",
+    "idb-keyval": "6.3.0",
+    "jszip": "3.10.2",
+    "konva": "10.13.0",
+    "mammoth": "1.13.1",
+    "pptxgenjs": "4.0.1",
+    "preact": "10.29.8",
+    "xlsx": "0.18.5"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "2.10.6",
+    "typescript": "5.9.3",
+    "vite": "8.4.1"
+  }
+}
